@@ -10,11 +10,17 @@
 ## DNSのセッティング時
 問題なく、内引き、外引きを設定するようにするが、ネットワーク自体を落としちゃったり、ネットワークの起動のデバイスを元から変更するとネットワーク設定がおかしくなったりする。
 
+### 文法チェック
+```.sh
+named-checkconf /etc/bind/named.conf.options
+named-checkzone hoge.develop.server hoge.develop.server
+named-checkzone hoge.develop.server hoge.develop.server.rev
+```
+
 ### 名前解決の確認
 * loopbakから行う
 * 同ネットワーク上から行う
 * 別ネットワーク上から行う  
-※どっちかがこけるなら、設定おかしい `named-checkconf /etc/bind/named.conf`
 ```.sh
 # digで内引き、外引きの設定確認
 dig @127.0.0.1 hogehoge.develop.server
