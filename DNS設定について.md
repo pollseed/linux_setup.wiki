@@ -14,7 +14,7 @@
 * loopbakから行う
 * 同ネットワーク上から行う
 * 別ネットワーク上から行う  
-※どっちかがこけるなら、設定おかしい
+※どっちかがこけるなら、設定おかしい `named-checkconf /etc/bind/named.conf`
 ```.sh
 # digで内引き、外引きの設定確認
 dig @127.0.0.1 hogehoge.develop.server
