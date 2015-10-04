@@ -24,3 +24,9 @@ sudo iptables -F
 ## 保存
 sudo service iptables save
 ```
+
+# yumの設定
+```.sh
+# c
+sudo yum -y install gcc
+```
