@@ -1,3 +1,6 @@
+# まずは、iosのリンク集(official)
+http://ftp.jaist.ac.jp/pub/Linux/CentOS/
+
 # 再起動
 ```.sh
 sudo reboot
