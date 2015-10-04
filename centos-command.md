@@ -1,4 +1,4 @@
-# まずは、iosのリンク集(official)
+# まずは、isoのリンク集(official)
 http://ftp.jaist.ac.jp/pub/Linux/CentOS/
 
 # 再起動
