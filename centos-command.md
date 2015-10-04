@@ -1,4 +1,23 @@
+# 再起動
+```.sh
+sudo reboot
+```
+
 # シャットダウン
 ```.sh
 /sbin/shutdown -h now
+```
+
+# よく使うコマンド
+```.sh
+# yum更新
+sudo yum update
+
+# iptables
+## 確認
+sudo iptables -L
+## 設定削除
+sudo iptables -F
+## 保存
+sudo service iptables save
 ```
