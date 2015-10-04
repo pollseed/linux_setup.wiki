@@ -29,4 +29,6 @@ sudo service iptables save
 ```.sh
 # c
 sudo yum -y install gcc
+# gdb系step
+debuginfo-install glibc-2.12-1.166.el6_7.3.x86_64
 ```
