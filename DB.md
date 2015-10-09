@@ -120,4 +120,27 @@ INSERT INTO `test`.`classify` (`classify_name`) VALUES ('食器');
 INSERT INTO `test`.`classify` (`classify_name`) VALUES ('書籍');
 INSERT INTO `test`.`classify` (`classify_name`) VALUES ('日用雑貨');
 
+# item
+INSERT INTO `test`.`item` (`pref_code`, `items_code`, `classify_code`) VALUES ('1', '1', '1');
+INSERT INTO `test`.`item` (`pref_code`, `items_code`, `classify_code`) VALUES ('1', '2', '1');
+INSERT INTO `test`.`item` (`pref_code`, `items_code`, `classify_code`) VALUES ('1', '3', '1');
+INSERT INTO `test`.`item` (`pref_code`, `items_code`, `classify_code`) VALUES ('1', '4', '1');
+INSERT INTO `test`.`item` (`pref_code`, `items_code`, `classify_code`) VALUES ('1', '5', '1');
+INSERT INTO `test`.`item` (`pref_code`, `items_code`, `classify_code`) VALUES ('1', '6', '1');
+INSERT INTO `test`.`item` (`pref_code`, `items_code`, `classify_code`) VALUES ('1', '7', '1');
+INSERT INTO `test`.`item` (`pref_code`, `items_code`, `classify_code`) VALUES ('1', '8', '1');
+INSERT INTO `test`.`item` (`pref_code`, `items_code`, `classify_code`) VALUES ('1', '1', '2');
+INSERT INTO `test`.`item` (`pref_code`, `items_code`, `classify_code`) VALUES ('1', '2', '2');
+INSERT INTO `test`.`item` (`pref_code`, `items_code`, `classify_code`) VALUES ('1', '3', '2');
+INSERT INTO `test`.`item` (`pref_code`, `items_code`, `classify_code`) VALUES ('1', '4', '2');
+INSERT INTO `test`.`item` (`pref_code`, `items_code`, `classify_code`) VALUES ('1', '5', '2');
+INSERT INTO `test`.`item` (`pref_code`, `items_code`, `classify_code`) VALUES ('1', '6', '2');
+INSERT INTO `test`.`item` (`pref_code`, `items_code`, `classify_code`) VALUES ('1', '7', '2');
+INSERT INTO `test`.`item` (`pref_code`, `items_code`, `classify_code`) VALUES ('1', '8', '2');
+INSERT INTO `test`.`item` (`pref_code`, `items_code`, `classify_code`) VALUES ('2', '1', '1');
+INSERT INTO `test`.`item` (`pref_code`, `items_code`, `classify_code`) VALUES ('2', '2', '1');
+INSERT INTO `test`.`item` (`pref_code`, `items_code`, `classify_code`) VALUES ('2', '3', '1');
+INSERT INTO `test`.`item` (`pref_code`, `items_code`, `classify_code`) VALUES ('2', '4', '1');
+
+
 ```
