@@ -30,6 +30,13 @@ CREATE TABLE `test`.`items` (
   `item_name` VARCHAR(128) NOT NULL,
   PRIMARY KEY (`item_code`));
 
+# classify
+CREATE TABLE `test`.`classify` (
+  `classify_id` INT NOT NULL AUTO_INCREMENT,
+  `classify_name` VARCHAR(128) NULL,
+  PRIMARY KEY (`classify_id`))
+ENGINE = InnoDB
+DEFAULT CHARACTER SET = utf8;
 ```
 
 #### DML
