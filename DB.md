@@ -1,5 +1,6 @@
 #### DDL
 ```.sql
+# item
 CREATE TABLE `item` (
   `pref_code` int(11) NOT NULL,
   `pref_name` varchar(128) NOT NULL,
@@ -14,6 +15,31 @@ CREATE TABLE `item` (
   KEY `idx_item2` (`item_code`,`classify_code`),
   KEY `idx_item3` (`classify_code`)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8
+
+# pref
+CREATE TABLE `pref` (
+  `pref_code` int(11) NOT NULL,
+  `pref_name` varchar(128) NOT NULL,
+  `pref_capital` varchar(128) DEFAULT NULL,
+  PRIMARY KEY (`pref_code`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8
+```
+
+#### DML
+```.sql
+# item
+insert into test.item (code, name, branch_code, branch_name, item_code, item_name, classify_code, classify_name) values (1, '東京', 1, '渋谷', 1, '石鹸', 1, '水洗用品');
+insert into test.item (code, name, branch_code, branch_name, item_code, item_name, classify_code, classify_name) values (1, '東京', 1, '渋谷', 2, 'タオル', 1, '水洗用品');
+insert into test.item (code, name, branch_code, branch_name, item_code, item_name, classify_code, classify_name) values (1, '東京', 1, '渋谷', 3, 'ハブラシ', 1, '水洗用品');
+insert into test.item (code, name, branch_code, branch_name, item_code, item_name, classify_code, classify_name) values (1, '東京', 2, '八重洲', 2, 'タオル', 1, '水洗用品');
+insert into test.item (code, name, branch_code, branch_name, item_code, item_name, classify_code, classify_name) values (1, '東京', 2, '八重洲', 3, 'ハブラシ', 1, '水洗用品');
+insert into test.item (code, name, branch_code, branch_name, item_code, item_name, classify_code, classify_name) values (1, '東京', 2, '八重洲', 4, 'コップ', 1, '水洗用品');
+insert into test.item (code, name, branch_code, branch_name, item_code, item_name, classify_code, classify_name) values (1, '東京', 2, '八重洲', 5, '箸', 2, '食器');
+insert into test.item (code, name, branch_code, branch_name, item_code, item_name, classify_code, classify_name) values (1, '東京', 2, '八重洲', 6, 'スプーン', 2, '食器');
+insert into test.item (code, name, branch_code, branch_name, item_code, item_name, classify_code, classify_name) values (2, '大阪', 1, '堺', 1, '石鹸', 1, '水洗用品');
+insert into test.item (code, name, branch_code, branch_name, item_code, item_name, classify_code, classify_name) values (2, '大阪', 1, '堺', 2, 'タオル', 1, '水洗用品');
+insert into test.item (code, name, branch_code, branch_name, item_code, item_name, classify_code, classify_name) values (2, '大阪', 1, '堺', 7, '雑誌', 3, '書籍');
+insert into test.item (code, name, branch_code, branch_name, item_code, item_name, classify_code, classify_name) values (2, '大阪', 1, '堺', 8, '爪切り', 4, '日用雑貨');
 
 ##### pref
 INSERT INTO PREF (pref_name, pref_code, pref_capital) VALUES ('北海道', '1 ', '札幌');
@@ -63,20 +89,4 @@ INSERT INTO PREF (pref_name, pref_code, pref_capital) VALUES ('大分県', '44 '
 INSERT INTO PREF (pref_name, pref_code, pref_capital) VALUES ('宮崎県', '45 ', '宮崎');
 INSERT INTO PREF (pref_name, pref_code, pref_capital) VALUES ('鹿児島県', '46 ', '鹿児島');
 INSERT INTO PREF (pref_name, pref_code, pref_capital) VALUES ('沖縄県', '47 ', '那覇');
-```
-
-#### DML
-```.sql
-insert into test.item (code, name, branch_code, branch_name, item_code, item_name, classify_code, classify_name) values (1, '東京', 1, '渋谷', 1, '石鹸', 1, '水洗用品');
-insert into test.item (code, name, branch_code, branch_name, item_code, item_name, classify_code, classify_name) values (1, '東京', 1, '渋谷', 2, 'タオル', 1, '水洗用品');
-insert into test.item (code, name, branch_code, branch_name, item_code, item_name, classify_code, classify_name) values (1, '東京', 1, '渋谷', 3, 'ハブラシ', 1, '水洗用品');
-insert into test.item (code, name, branch_code, branch_name, item_code, item_name, classify_code, classify_name) values (1, '東京', 2, '八重洲', 2, 'タオル', 1, '水洗用品');
-insert into test.item (code, name, branch_code, branch_name, item_code, item_name, classify_code, classify_name) values (1, '東京', 2, '八重洲', 3, 'ハブラシ', 1, '水洗用品');
-insert into test.item (code, name, branch_code, branch_name, item_code, item_name, classify_code, classify_name) values (1, '東京', 2, '八重洲', 4, 'コップ', 1, '水洗用品');
-insert into test.item (code, name, branch_code, branch_name, item_code, item_name, classify_code, classify_name) values (1, '東京', 2, '八重洲', 5, '箸', 2, '食器');
-insert into test.item (code, name, branch_code, branch_name, item_code, item_name, classify_code, classify_name) values (1, '東京', 2, '八重洲', 6, 'スプーン', 2, '食器');
-insert into test.item (code, name, branch_code, branch_name, item_code, item_name, classify_code, classify_name) values (2, '大阪', 1, '堺', 1, '石鹸', 1, '水洗用品');
-insert into test.item (code, name, branch_code, branch_name, item_code, item_name, classify_code, classify_name) values (2, '大阪', 1, '堺', 2, 'タオル', 1, '水洗用品');
-insert into test.item (code, name, branch_code, branch_name, item_code, item_name, classify_code, classify_name) values (2, '大阪', 1, '堺', 7, '雑誌', 3, '書籍');
-insert into test.item (code, name, branch_code, branch_name, item_code, item_name, classify_code, classify_name) values (2, '大阪', 1, '堺', 8, '爪切り', 4, '日用雑貨');
 ```
