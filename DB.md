@@ -23,6 +23,13 @@ CREATE TABLE `pref` (
   `pref_capital` varchar(128) DEFAULT NULL,
   PRIMARY KEY (`pref_code`)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8
+
+# items
+CREATE TABLE `test`.`items` (
+  `item_code` INT NOT NULL AUTO_INCREMENT,
+  `item_name` VARCHAR(128) NOT NULL,
+  PRIMARY KEY (`item_code`));
+
 ```
 
 #### DML
