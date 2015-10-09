@@ -1,3 +1,18 @@
+#### DDL
+```.sql
+CREATE TABLE `item` (
+  `code` int(11) NOT NULL AUTO_INCREMENT,
+  `name` varchar(128) NOT NULL,
+  `branch_code` int(11) NOT NULL,
+  `branch_name` varchar(128) NOT NULL,
+  `item_code` int(11) NOT NULL,
+  `item_name` varchar(128) NOT NULL,
+  `classify_code` int(11) NOT NULL,
+  `classify_name` varchar(128) NOT NULL,
+  PRIMARY KEY (`code`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8
+```
+
 #### DML
 ```.sql
 insert into test.item (code, name, branch_code, branch_name, item_code, item_name, classify_code, classify_name) values (1, '東京', 1, '渋谷', 1, '石鹸', 1, '水洗用品');
