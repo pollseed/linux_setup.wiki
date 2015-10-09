@@ -104,4 +104,15 @@ INSERT INTO PREF (pref_name, pref_code, pref_capital) VALUES ('大分県', '44 '
 INSERT INTO PREF (pref_name, pref_code, pref_capital) VALUES ('宮崎県', '45 ', '宮崎');
 INSERT INTO PREF (pref_name, pref_code, pref_capital) VALUES ('鹿児島県', '46 ', '鹿児島');
 INSERT INTO PREF (pref_name, pref_code, pref_capital) VALUES ('沖縄県', '47 ', '那覇');
+
+# items
+INSERT INTO `test`.`items` (`item_name`) VALUES ('石鹸');
+INSERT INTO `test`.`items` (`item_name`) VALUES ('タオル');
+INSERT INTO `test`.`items` (`item_name`) VALUES ('ハブラシ');
+INSERT INTO `test`.`items` (`item_name`) VALUES ('コップ');
+INSERT INTO `test`.`items` (`item_name`) VALUES ('箸');
+INSERT INTO `test`.`items` (`item_name`) VALUES ('スプーン');
+INSERT INTO `test`.`items` (`item_name`) VALUES ('雑誌');
+INSERT INTO `test`.`items` (`item_name`) VALUES ('爪切り');
+
 ```
