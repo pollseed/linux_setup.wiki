@@ -114,4 +114,10 @@ INSERT INTO `test`.`items` (`item_name`) VALUES ('スプーン');
 INSERT INTO `test`.`items` (`item_name`) VALUES ('雑誌');
 INSERT INTO `test`.`items` (`item_name`) VALUES ('爪切り');
 
+# classify
+INSERT INTO `test`.`classify` (`classify_name`) VALUES ('水洗用品');
+INSERT INTO `test`.`classify` (`classify_name`) VALUES ('食器');
+INSERT INTO `test`.`classify` (`classify_name`) VALUES ('書籍');
+INSERT INTO `test`.`classify` (`classify_name`) VALUES ('日用雑貨');
+
 ```
