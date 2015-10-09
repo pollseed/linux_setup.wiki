@@ -2,19 +2,18 @@
 ```.sql
 # item
 CREATE TABLE `item` (
+  `id` bigint(20) NOT NULL AUTO_INCREMENT,
   `pref_code` int(11) NOT NULL,
-  `pref_name` varchar(128) NOT NULL,
-  `branch_code` int(11) NOT NULL,
-  `branch_name` varchar(128) NOT NULL,
-  `item_code` int(11) NOT NULL,
-  `item_name` varchar(128) NOT NULL,
+  `items_code` int(11) NOT NULL,
   `classify_code` int(11) NOT NULL,
-  `classify_name` varchar(128) NOT NULL,
-  PRIMARY KEY (`pref_code`,`branch_code`,`item_code`,`classify_code`),
-  KEY `idx_item1` (`branch_code`,`item_code`,`classify_code`),
-  KEY `idx_item2` (`item_code`,`classify_code`),
-  KEY `idx_item3` (`classify_code`)
-) ENGINE=InnoDB DEFAULT CHARSET=utf8
+  PRIMARY KEY (`id`),
+  KEY `fk_item2_idx` (`items_code`),
+  KEY `fk_item3_idx` (`classify_code`),
+  KEY `fk_item1` (`pref_code`),
+  CONSTRAINT `fk_item1` FOREIGN KEY (`pref_code`) REFERENCES `pref` (`pref_code`) ON DELETE NO ACTION ON UPDATE NO ACTION,
+  CONSTRAINT `fk_item2` FOREIGN KEY (`items_code`) REFERENCES `items` (`item_code`) ON DELETE NO ACTION ON UPDATE NO ACTION,
+  CONSTRAINT `fk_item3` FOREIGN KEY (`classify_code`) REFERENCES `classify` (`classify_id`) ON DELETE NO ACTION ON UPDATE NO ACTION
+) ENGINE=InnoDB AUTO_INCREMENT=2 DEFAULT CHARSET=utf8
 
 # pref
 CREATE TABLE `pref` (
