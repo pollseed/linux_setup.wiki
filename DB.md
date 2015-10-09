@@ -1,3 +1,18 @@
+# before
+```.sql
+CREATE TABLE `item` (
+  `id` bigint(20) NOT NULL AUTO_INCREMENT,
+  `pref_code` int(11) NOT NULL,
+  `items_code` int(11) NOT NULL,
+  `classify_code` int(11) NOT NULL,
+  PRIMARY KEY (`id`),
+  KEY `fk_item2_idx` (`items_code`),
+  KEY `fk_item3_idx` (`classify_code`),
+  CONSTRAINT `fk_item2` FOREIGN KEY (`items_code`) REFERENCES `items` (`items_code`) ON DELETE NO ACTION ON UPDATE NO ACTION,
+  CONSTRAINT `fk_item3` FOREIGN KEY (`classify_code`) REFERENCES `classify` (`classify_id`) ON DELETE NO ACTION ON UPDATE NO ACTION
+) ENGINE=InnoDB AUTO_INCREMENT=22 DEFAULT CHARSET=utf8
+```
+
 #### DDL
 ```.sql
 # item
