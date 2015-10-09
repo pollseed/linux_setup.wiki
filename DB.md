@@ -1,7 +1,7 @@
 #### DDL
 ```.sql
 CREATE TABLE `item` (
-  `code` int(11) NOT NULL AUTO_INCREMENT,
+  `code` int(11) NOT NULL,
   `name` varchar(128) NOT NULL,
   `branch_code` int(11) NOT NULL,
   `branch_name` varchar(128) NOT NULL,
@@ -9,7 +9,10 @@ CREATE TABLE `item` (
   `item_name` varchar(128) NOT NULL,
   `classify_code` int(11) NOT NULL,
   `classify_name` varchar(128) NOT NULL,
-  PRIMARY KEY (`code`)
+  PRIMARY KEY (`code`,`branch_code`,`item_code`,`classify_code`),
+  KEY `idx_item1` (`branch_code`,`item_code`,`classify_code`),
+  KEY `idx_item2` (`item_code`,`classify_code`),
+  KEY `idx_item3` (`classify_code`)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8
 ```
 
