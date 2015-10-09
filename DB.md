@@ -25,10 +25,11 @@ CREATE TABLE `pref` (
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8
 
 # items
-CREATE TABLE `test`.`items` (
-  `item_code` INT NOT NULL AUTO_INCREMENT,
-  `item_name` VARCHAR(128) NOT NULL,
-  PRIMARY KEY (`item_code`));
+CREATE TABLE `items` (
+  `item_code` int(11) NOT NULL AUTO_INCREMENT,
+  `item_name` varchar(128) NOT NULL,
+  PRIMARY KEY (`item_code`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8
 
 # classify
 CREATE TABLE `test`.`classify` (
